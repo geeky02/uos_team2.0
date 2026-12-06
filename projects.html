@@ -1,638 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="irstheme">
-
-    <title> Unios Team </title>
-
-    <link href="assets/css/themify-icons.css" rel="stylesheet">
-    <link href="assets/css/flaticon.css" rel="stylesheet">
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/animate.css" rel="stylesheet">
-    <link href="assets/css/owl.carousel.css" rel="stylesheet">
-    <link href="assets/css/owl.theme.css" rel="stylesheet">
-    <link href="assets/css/slick.css" rel="stylesheet">
-    <link href="assets/css/slick-theme.css" rel="stylesheet">
-    <link href="assets/css/swiper.min.css" rel="stylesheet">
-    <link href="assets/css/owl.transitions.css" rel="stylesheet">
-    <link href="assets/css/jquery.fancybox.css" rel="stylesheet">
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-    <style>
-        .filter-btn {
-            background: none;
-            border: 2px solid #63c2ea;
-            color: #63c2ea;
-            padding: 10px 20px;
-            margin: 0 10px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            border-radius: 5px;
-        }
-
-        /* Hover effect for buttons */
-        .filter-btn:hover {
-            background: #63c2ea;
-            color: white;
-            border-color: #63c2ea;
-            /* Change border color on hover */
-            box-shadow: 0 0 10px rgba(99, 194, 234, 0.6);
-            /* Add glow effect on hover */
-        }
-
-        /* Active effect for buttons (when clicked) */
-        .filter-btn:active {
-            background: #63c2ea;
-            color: white;
-            border-color: #63c2ea;
-            /* Darker border on active */
-            transform: scale(0.98);
-            /* Slight shrink to indicate a press */
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-            /* Subtle shadow to add depth */
-        }
-
-        /* Active button stays active after being clicked */
-        .filter-btn.active {
-            background: #63c2ea;
-            color: white;
-            border-color: #63c2ea;
-            box-shadow: none;
-        }
-
-        /* Border style for cards */
-        .grid .inner {
-            border: 4px solid hsl(198, 100%, 92%);
-            /* Set the initial border */
-            padding: 1px;
-            border-radius: 10px;
-            transition: all 0.3s ease;
-        }
-        
-        .project-filters {
-            margin-bottom: 50px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — Miraisoftai</title>
+  <meta name="description" content="Selected projects for startups and established companies across Japan and beyond.">
+  <meta name="theme-color" content="#f6f4ff">
+  <meta property="og:title" content="Work we're proud of — Miraisoftai">
+  <meta property="og:description" content="Web platforms, mobile apps, AI and blockchain products — designed and built in Japan.">
+  <meta property="og:image" content="assets/img/web.webp">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/finance.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
-
 <body>
 
-    <!-- start page-wrapper -->
-    <div class="page-wrapper">
-
-        <!-- start preloader -->
-        <div class="preloader">
-            <div class="sk-cube-grid">
-                <div class="sk-cube sk-cube1"></div>
-                <div class="sk-cube sk-cube2"></div>
-                <div class="sk-cube sk-cube3"></div>
-                <div class="sk-cube sk-cube4"></div>
-                <div class="sk-cube sk-cube5"></div>
-                <div class="sk-cube sk-cube6"></div>
-                <div class="sk-cube sk-cube7"></div>
-                <div class="sk-cube sk-cube8"></div>
-                <div class="sk-cube sk-cube9"></div>
-            </div>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Miraisoftai home">
+        <span class="brand__mark" lang="ja">未来</span>
+        <span class="brand__name">miraisoftai</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Work</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" aria-label="Language">
+          <span class="is-active" aria-current="true">EN</span>
+          <span lang="ja" title="日本語版は準備中です"><span class="lang__ja-full">日本語</span><span class="lang__ja-short">JA</span></span>
         </div>
-        <!-- end preloader -->
-
-        <!-- Start header -->
-        <header id="header" class="site-header header-style-1">
-            <nav class="navigation navbar navbar-default">
-                <div class="container">
-                    <div class="nav-row clearfix">
-                        <div class="navbar-header">
-                            <button type="button" class="open-btn">
-                                <span class="sr-only">Toggle navigation</span>
-                                <span class="icon-bar"></span>
-                                <span class="icon-bar"></span>
-                                <span class="icon-bar"></span>
-                            </button>
-                            <a class="navbar-brand" href="index.html"><img src="assets/images/logo.png" alt></a>
-                        </div>
-                        <div id="navbar" class="navbar-collapse collapse navbar-right navigation-holder">
-                            <button class="close-navbar"><i class="ti-close"></i></button>
-                            <ul class="nav navbar-nav">
-                                <li class="">
-                                    <a href="index.html">Home</a>
-                                </li>
-                                <!-- <li class="">
-                                    <a href="about.html">About</a>
-                                </li> -->
-                                <li class="">
-                                    <a href="team.html">Team</a>
-                                </li>
-                                <!-- <li class="">
-                                    <a href="testimonials.html">Testimonials</a>
-                                </li> -->
-                                <li class="">
-                                    <a href="services.html">Services</a>
-                                    <!-- <ul class="sub-menu">
-                                        <li><a href="services.html">Services</a></li>
-                                        <li><a href="services-s2.html">Services style 2</a></li>
-                                        <li><a href="service-single.html">Web Development</a></li>
-                                        <li><a href="content-engineering.html">Content Engineering</a></li>
-                                        <li><a href="capital-marketing.html">Capital Marketing</a></li>
-                                        <li><a href="data-security.html">Data Security</a></li>
-                                        <li><a href="cyber-security.html">Cyber Security</a></li>
-                                    </ul> -->
-                                </li>
-                                <li class="">
-                                    <a href="projects.html">Project</a>
-                                </li>
-
-                                <!-- <li class="menu-item-has-children">
-                                    <a href="#">Blog</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="blog.html">Blog Default</a></li>
-                                        <li><a href="blog-left-sidebar.html">Blog left sidebar</a></li>
-                                        <li><a href="blog-fullwidth.html">Blog full width</a></li>
-                                        <li class="menu-item-has-children">
-                                            <a href="#Level3">Blog Details</a>
-                                            <ul class="sub-menu">
-                                                <li><a href="blog-single.html">Blog Single Default</a></li>
-                                                <li><a href="blog-single-left-sidebar.html">Blog single left sidebar</a></li>
-                                                <li><a href="blog-single-fullwidth.html">Blog single full width</a></li>
-                                            </ul>
-                                        </li>
-                                    </ul>
-                                </li> -->
-                                <li><a href="contact.html">Contact</a></li>
-                            </ul>
-                        </div><!-- end of nav-collapse -->
-
-
-                    </div>
-                </div><!-- end of container -->
-            </nav>
-        </header>
-        <!-- end of header -->
-
-
-        <!-- start page-title -->
-        <section class="page-title">
-            <div class="container">
-                <div class="row">
-                    <div class="col col-xs-12">
-                        <h2>Projects</h2>
-                    </div>
-                </div> <!-- end row -->
-            </div> <!-- end container -->
-        </section>
-        <!-- end page-title -->
-
-
-        <!-- start case-study-section-s2 -->
-        <section class="case-study-section-s2 section-padding">
-            <div class="container">
-                <div class="row">
-                    <div class="col col-lg-5 col-md-5">
-                        <div class="section-title-s3">
-                            <span>PROJECTS</span>
-                            <h2>Check our latest project,done for client!</h2>
-                        </div>
-                    </div>
-                    <div class="col col-lg-6 col-lg-offset-1 col-md-7">
-                        <div class="text">
-                            <p>Check out our latest project, successfully delivered for a valued client! This solution
-                                demonstrates our expertise in cutting-edge technologies, tailored to meet their specific
-                                needs and drive real results.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="row">
-                    <div class="col col-xs-12">
-                        <div class="project-filters">
-                            <button class="filter-btn active" data-category="all">All Projects</button>
-                            <button class="filter-btn" data-category="blockchain">Blockchain Projects</button>
-                            <button class="filter-btn" data-category="mobile">Mobile Projects</button>
-                            <button class="filter-btn" data-category="AI">AI Projects</button>
-                            <button class="filter-btn" data-category="ux/ui">UX/UI Projects</button>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="row">
-                    <div class="col col-xs-12">
-                        <div class="content-area clearfix">
-                            <div class="case-grids clearfix">
-                                <div class="grid" data-category="blockchain">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-1.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>React.js, Styled-Components, core-js</h3>
-                                                <a href="https://eggcellent.mosesmawuru.pro/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/effcellent-nft" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="mobile">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-2.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>React.js, Typescript, Styled-Components</h3>
-                                                <a href="https://hodalica.mosesmawuru.pro/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/hodalica" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="blockchain">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-3.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>Angular, Zone.js, Typescript, Web3.js, Firebase</h3>
-                                                <a href="https://rebase.gg/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/rebase" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="blockchain">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-4.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>React.js, Styled-Components, Web3.js, Swiper</h3>
-                                                <a href="https://gamerhub.mosesmawuru.pro/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/gamehub-hackathon" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="blockchain">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-5.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>React.js, Next.js, ApexChart.js, Goober, AOS, Headless UI, Tailwind
-                                                    CSS</h3>
-                                                <a href="https://parasol.finance/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/parasol" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-6.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>CodeIngiter, PHP, Bootstrap, JQuery, Razorpay</h3>
-                                                <a href="https://www.enatyam.com/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/enatyam" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="mobile">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-7.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>Wix, React.js, Lodash, Google Cloud CDN</h3>
-                                                <a href="https://www.mobile-hauswirtschaft.com/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/mobile-hauswirtschaft" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="AI">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-8.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>Squarespace, Squarespace Commerce</h3>
-                                                <a href="https://www.capeofgoodhope.com.sg/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/capeofgoodhope" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="AI">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-9.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>WordPress, PHP, MySQL, Swiper, JQuery, Yoast SEO</h3>
-                                                <a href="https://soapart.sg/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/soapart" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-10.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>WordPress, PHP, MySQL, Slick, JQuery</h3>
-                                                <a href="https://yuri-banno-9.com/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/yuri-banno" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-11.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>Shopify, jsDelivr, GSAP, core-js, Booerang</h3>
-                                                <a href="https://minerva-sleep.jp/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/minerva-sleep" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-12.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>GSAP, Backbone.js, Underscore.js, cdnjs, jsDelivr, Cloudflare</h3>
-                                                <a href="https://www.kao.co.jp/essential/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/essential" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="mobile">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-13.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>React Native, Django, MySQL</h3>
-                                                <a href="http://hivelogix.tech:3000/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/hivelogix" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-14.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>GoDaddy Website Builder, React, Require JS</h3>
-                                                <a href="https://learning-mandarin.com/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/learning-mandarin" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="grid" data-category="ux/ui">
-                                    <div class="inner">
-                                        <div class="img-holder">
-                                            <img src="assets/images/latest-projects/img-15.jpg" alt>
-                                        </div>
-                                        <div class="details">
-                                            <div class="info">
-                                                <h3>CodeIgniter, PHP, JQuery, WhatsApp Business Chat</h3>
-                                                <a href="https://www.learnkathakonline.com/"
-                                                    style="padding-right: 20px; font-size:x-large;"><i
-                                                        class="ti-link"></i></a>
-                                                <a href="https://github.com/unios-team/learnkathakonline" style="font-size:x-large;"><i class="ti-github"></i></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> <!-- end container -->
-        </section>
-        <!-- end case-study-section-s2 -->
-
-
-        <!-- start news-letter-section -->
-
-        <!-- end news-letter-section -->
-
-
-        <!-- start site-footer -->
-        <footer class="site-footer">
-            <div class="upper-footer">
-                <div class="container">
-                    <div class="row">
-                        <div class="separator"></div>
-                        <div class="col col-lg-4 col-md-3 col-sm-6">
-                            <div class="widget about-widget">
-                                <div class="logo widget-title">
-                                    <img src="assets/images/footer-logo.png" alt>
-                                </div>
-                                <p>Unios is a forward-thinking team of experts specializing in blockchain, AI,
-                                    full-stack development, mobile solutions, and DevOps, dedicated to delivering
-                                    innovative, scalable technology solutions.</p>
-                                <ul>
-                                    <li><a href="https://github.com/unios-team"><script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script> 
-                                        <dotlottie-player src="https://lottie.host/a259662c-69de-4ebf-b3f9-a046f256b489/2aq5f6SNKV.json" background="transparent" speed="1" style="width: 60px; height: 60px;" loop autoplay></dotlottie-player></a></li>
-                                    <li><a href="mailto:contact@unios.site"><script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script> 
-
-                                        <dotlottie-player src="https://lottie.host/55afbd97-a113-4746-9f92-88c5d537e542/FUvgRu9WpK.json" background="transparent" speed="1" style="width: 60px; height: 60px;" loop autoplay></dotlottie-player></li>
-                                    <!-- <li><a href="#"><script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script> 
-
-                                        <dotlottie-player src="https://lottie.host/0810ba2a-10a7-4789-9d97-16635e0546c3/wJSj7WBX0x.json" background="transparent" speed="1" style="width: 60px; height: 60px;" loop autoplay></dotlottie-player></a></li>
-                                    <li><a href="#"><script src="https://unpkg.com/@dotlottie/player-component@latest/dist/dotlottie-player.mjs" type="module"></script> 
-
-                                        <dotlottie-player src="https://lottie.host/02cc1a69-d88b-4d83-a011-43ba3224dbf7/r6rmcoLQND.json" background="transparent" speed="1" style="width: 60px; height: 60px;" loop autoplay></dotlottie-player></a></li> -->
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col col-lg-3 col-md-3 col-sm-6">
-                            <div class="widget contact-widget service-link-widget">
-                                <div class="widget-title">
-                                    <h3>Contact</h3>
-                                </div>
-                                <ul>
-                                    <li>51 Shipyard Crescent, Singapore</li>
-                                    <li><span>Phone:</span> +17073482685</li>
-                                    <li><span>Email:</span> contact@unios.site</li>
-                                    <li><span>Office Time:</span> 9AM- 5PM</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col col-lg-3 col-md-3 col-sm-6">
-                            <div class="widget link-widget">
-                                <div class="widget-title">
-                                    <h3>Services</h3>
-                                </div>
-                                <ul>
-                                    <li>Web Development</li>
-                                    <li>Mobile Development</li>
-                                    <li>Blockchain Development</li>
-                                    <li>Artificial Intelligence</li>
-                                    <li>DevOps & Cloud Solutions</li>
-                                    <li>UI/UX & Design</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col col-lg-2 col-md-3 col-sm-6">
-                            <div class="widget link-widget">
-                                <div class="widget-title">
-                                    <h3>Company</h3>
-                                </div>
-                                <ul>
-                                    <li><a href="about.html">About our Team</a></li>
-                                    <li><a href="projects-s2.html">Latest Projects</a></li>
-                                    <li><a href="contact.html">Contact Us</a></li>
-                                    <li><a href="services.html">Services</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div> <!-- end container -->
-            </div>
-            <div class="lower-footer">
-                <div class="container">
-                    <div class="row">
-                        <div class="separator"></div>
-                        <div class="col col-xs-12">
-                            <p class="copyright">Copyright © 2024 unios. All rights reserved.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <!-- end site-footer -->
+        <a class="btn btn--blue btn--sm" href="contact.html">Start a project</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="icon-open" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-close" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Work</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--blue" href="contact.html">Start a project</a>
+      </nav>
     </div>
-    <!-- end of page-wrapper -->
+  </header>
 
+    <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our work</p>
+        <div class="page-hero__row">
+          <h1 class="display display--page">Work we're<br><span class="text-blue">proud</span> of<span class="dot">.</span></h1>
+          <p class="lead">Selected projects for startups and established companies across Japan and beyond.</p>
+        </div>
+      </div>
+    </section>
 
+    <section class="featured-section">
+      <div class="container">
+        <article class="featured">
+          <figure class="photo">
+            <img src="assets/img/finance.webp" alt="Laptop with the Kanso Finance analytics dashboard" width="1400" height="997" fetchpriority="high">
+            <figcaption class="tag">Featured case study</figcaption>
+          </figure>
+          <div class="featured__body">
+            <p class="featured__meta">Concept · Fintech · [YEAR]</p>
+            <h2 class="featured__title">Kanso Finance</h2>
+            <div class="featured__copy">
+              <p><strong>Challenge —</strong> [One or two lines on the client's problem.]</p>
+              <p><strong>What we did —</strong> [Design, web platform and mobile app.]</p>
+            </div>
+            <div class="featured__spacer"></div>
+            <div class="stats">
+              <div class="stat" style="background: var(--tint-lilac)"><b>[X]%</b><span>[Result]</span></div>
+              <div class="stat" style="background: var(--tint-yellow)"><b>[X]x</b><span>[Result]</span></div>
+              <div class="stat" style="background: var(--tint-green)"><b>[X]</b><span>[Result]</span></div>
+            </div>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">Flutter</span><span class="tag">AWS</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <!-- All JavaScript files
-    ================================================== -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
+    <section class="projects-section">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button class="filter" type="button" data-filter="blockchain" aria-pressed="false">Blockchain</button>
+          <button class="filter" type="button" data-filter="cloud" aria-pressed="false">Cloud</button>
+        </div>
+        <div class="work-grid">
+          <article class="work-item" data-category="web">
+            <div class="photo photo--badge-sm"><img src="assets/img/travel.webp" alt="Map, camera and travel notebook" width="1400" height="1106" loading="lazy"><span class="tag">Web</span></div>
+            <h3>Roam Japan</h3>
+            <p>Concept · Next.js · Stripe</p>
+          </article>
+          <article class="work-item" data-category="mobile">
+            <div class="photo photo--badge-sm photo--top"><img src="assets/img/food.webp" alt="Bento Go app screens" width="844" height="1200" loading="lazy"><span class="tag">Mobile</span></div>
+            <h3>Bento Go</h3>
+            <p>Concept · React Native</p>
+          </article>
+          <article class="work-item" data-category="ai">
+            <div class="photo photo--badge-sm"><img src="assets/img/ai.webp" alt="Engineers working on laptops" width="1400" height="2099" loading="lazy"><span class="tag">AI</span></div>
+            <h3>Tomo AI</h3>
+            <p>Concept · Python · LLM</p>
+          </article>
+          <article class="work-item" data-category="blockchain">
+            <div class="photo photo--badge-sm"><img src="assets/img/nft.webp" alt="Forma Market app screens" width="736" height="552" loading="lazy"><span class="tag">Blockchain</span></div>
+            <h3>Forma Market</h3>
+            <p>Concept · Solidity · Web3.js</p>
+          </article>
+          <article class="work-item" data-category="web">
+            <div class="photo photo--badge-sm"><img src="assets/img/finance.webp" alt="Laptop with an analytics dashboard" width="1400" height="997" loading="lazy"><span class="tag">Web</span></div>
+            <h3>Pulse Workspace</h3>
+            <p>Concept · React · Node.js</p>
+          </article>
+          <article class="work-item" data-category="mobile">
+            <div class="photo photo--badge-sm"><img src="assets/img/fitness.webp" alt="Athlete lifting a barbell" width="1400" height="933" loading="lazy"><span class="tag">Mobile</span></div>
+            <h3>Move Daily</h3>
+            <p>Concept · Flutter · Firebase</p>
+          </article>
+          <article class="work-item" data-category="cloud">
+            <div class="photo photo--badge-sm"><img src="assets/img/cloud.webp" alt="Server racks with network cables" width="1400" height="786" loading="lazy"><span class="tag">Cloud</span></div>
+            <h3>Nimbus Cloud</h3>
+            <p>Concept · AWS · Terraform</p>
+          </article>
+          <article class="work-item" data-category="ai">
+            <div class="photo photo--badge-sm"><img src="assets/img/docs.webp" alt="Hand writing on documents with a pen" width="1400" height="934" loading="lazy"><span class="tag">AI</span></div>
+            <h3>Scribe AI</h3>
+            <p>Concept · PyTorch · GCP</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <!-- Plugins for this template -->
-    <script src="assets/js/jquery-plugin-collection.js"></script>
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta cta--yellow reveal">
+          <span class="cta__shape cta__shape--pink" aria-hidden="true"></span>
+          <h2 class="cta__title">Your project<br>could be next.</h2>
+          <a class="btn btn--blue btn--lg" href="contact.html">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <!-- Custom script for this template -->
-    <script src="assets/js/script.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const filterButtons = document.querySelectorAll('.filter-btn');
-            const projects = document.querySelectorAll('.grid');
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="Miraisoftai home">
+          <span class="brand__mark" lang="ja">未来</span>
+          <span class="brand__name">miraisoftai</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <p class="footer-email">[EMAIL]</p>
+      </div>
+      <p class="footer-copy">© 2026 Miraisoftai · [ADDRESS], Japan</p>
+    </div>
+  </footer>
 
-            filterButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    // Remove active class from all buttons
-                    filterButtons.forEach(btn => btn.classList.remove('active'));
-                    // Add active class to clicked button
-                    button.classList.add('active');
-
-                    const category = button.getAttribute('data-category');
-
-                    projects.forEach(project => {
-                        if (category === 'all' || project.getAttribute('data-category') === category) {
-                            project.classList.remove('hidden');
-                        } else {
-                            project.classList.add('hidden');
-                        }
-                    });
-                });
-            });
-        });
-    </script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const filterButtons = document.querySelectorAll('.filter-btn');
-            const projects = document.querySelectorAll('.grid');
-
-            filterButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    // Remove active class from all buttons
-                    filterButtons.forEach(btn => btn.classList.remove('active'));
-                    // Add active class to clicked button
-                    button.classList.add('active');
-
-                    const category = button.getAttribute('data-category');
-
-                    projects.forEach(project => {
-                        if (category === 'all' || project.getAttribute('data-category') === category) {
-                            project.classList.remove('hidden');
-                        } else {
-                            project.classList.add('hidden');
-                        }
-                    });
-                });
-            });
-        });
-    </script>
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
