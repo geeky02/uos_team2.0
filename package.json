@@ -2,6 +2,9 @@
   "name": "uos-team-portfolio",
   "version": "1.0.0",
   "description": "Portfolio team website with automated speed optimization tools",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "start": "serve .",
     "minify": "cleancss -o assets/css/style.min.css assets/css/style.css",
