@@ -86,6 +86,69 @@
     });
   }
 
+  /* ---------- Cal.com booking (contact page) ----------
+     Set CAL_LINK to your Cal.com event, e.g. "miraisoftai/30min".
+     While it is empty the booking section and its button stay hidden. */
+  var CAL_LINK = "dev-sirius-0hvrep/30min";
+  var CAL_ORIGIN = "https://cal.com";
+
+  var booking = document.querySelector("#book");
+  if (booking && CAL_LINK) {
+    booking.hidden = false;
+    document.body.classList.add("has-booking");
+
+    var loadCal = function () {
+      (function (C, A, L) {
+        var p = function (a, ar) { a.q.push(ar); };
+        var d = C.document;
+        C.Cal = C.Cal || function () {
+          var cal = C.Cal; var ar = arguments;
+          if (!cal.loaded) {
+            cal.ns = {}; cal.q = cal.q || [];
+            d.head.appendChild(d.createElement("script")).src = A;
+            cal.loaded = true;
+          }
+          if (ar[0] === L) {
+            var api = function () { p(api, arguments); };
+            var namespace = ar[1];
+            api.q = api.q || [];
+            if (typeof namespace === "string") {
+              cal.ns[namespace] = cal.ns[namespace] || api;
+              p(cal.ns[namespace], ar);
+              p(cal, ["initNamespace", namespace]);
+            } else p(cal, ar);
+            return;
+          }
+          p(cal, ar);
+        };
+      })(window, "https://app.cal.com/embed/embed.js", "init");
+
+      var config = { layout: "month_view", theme: "light" };
+      var nameField = document.querySelector("#f-name");
+      var emailField = document.querySelector("#f-email");
+      if (nameField && nameField.value) config.name = nameField.value;
+      if (emailField && emailField.value) config.email = emailField.value;
+
+      window.Cal("init", "booking", { origin: CAL_ORIGIN });
+      window.Cal.ns.booking("inline", { elementOrSelector: "#cal-inline", calLink: CAL_LINK, config: config });
+      window.Cal.ns.booking("ui", {
+        theme: "light",
+        layout: "month_view",
+        hideEventTypeDetails: false,
+        cssVarsPerTheme: { light: { "cal-brand": "#3b3bf5" } }
+      });
+    };
+
+    if ("IntersectionObserver" in window && location.hash !== "#book") {
+      var calIo = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) { calIo.disconnect(); loadCal(); }
+      }, { rootMargin: "400px 0px" });
+      calIo.observe(booking);
+    } else {
+      loadCal();
+    }
+  }
+
   /* ---------- Reveal on scroll ---------- */
   var reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && reveals.length) {

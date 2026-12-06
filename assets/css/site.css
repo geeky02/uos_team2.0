@@ -804,6 +804,51 @@ select.input {
 .form-status.is-ok { color: var(--green-ink); }
 .form-status.is-error { color: #c2261a; }
 
+/* Cal.com booking (contact page) — hidden until a Cal.com link is set in site.js */
+.contact-aside__book { display: none; position: relative; align-self: flex-start; margin-top: 32px; }
+.has-booking .contact-aside__book { display: inline-flex; }
+
+.booking {
+  display: flex;
+  gap: 48px;
+  margin-top: 20px;
+  padding: 56px;
+  border-radius: 32px;
+  background: var(--white);
+  scroll-margin-top: 24px;
+}
+.booking[hidden] { display: none; }
+.booking__intro { flex: 0 0 300px; min-width: 0; }
+.booking__title {
+  padding-top: 14px;
+  font-size: clamp(30px, 2.8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+html[lang="ja"] .booking__title { line-height: 1.35; }
+.booking__text { padding-top: 16px; font-size: 16px; line-height: 1.7; }
+.booking__facts { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 24px; }
+.booking__note { padding-top: 16px; font-size: 13px; color: var(--muted); }
+.booking__cal {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 600px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--bg);
+}
+.booking__cal:empty::before {
+  content: attr(data-loading);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  color: var(--muted);
+}
+
 .office { padding-top: 20px; }
 .office .photo { height: 380px; border-radius: 32px; }
 
@@ -869,6 +914,8 @@ html[lang="ja"] .svc__body > p { line-height: 1.8; }
   .contact-grid { flex-direction: column; }
   .contact-aside { flex: none; }
   .contact-aside .next-steps { margin-top: 32px; max-width: 360px; }
+  .booking { flex-direction: column; gap: 32px; }
+  .booking__intro { flex: none; max-width: 560px; }
 }
 
 @media (max-width: 980px) {
@@ -1042,6 +1089,10 @@ html[lang="ja"] .svc__body > p { line-height: 1.8; }
   .contact-form-card { padding: 28px 20px; border-radius: 28px; }
   .form-grid { grid-template-columns: 1fr; }
   .form .btn { width: 100%; }
+  .contact-aside__book { align-self: stretch; }
+  .booking { padding: 28px 16px 16px; border-radius: 28px; }
+  .booking__intro { padding-inline: 4px; }
+  .booking__cal { min-height: 640px; border-radius: 20px; }
   .office .photo { height: 380px; border-radius: 28px; }
   .contact-page .site-footer { padding-top: 56px; }
 }
