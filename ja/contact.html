@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ — Miraisoftai</title>
+  <meta name="description" content="プロジェクトについてお聞かせください。担当者からご連絡のうえ、オンラインでヒアリングを行います。">
+  <meta name="theme-color" content="#f6f4ff">
+  <meta property="og:title" content="一緒に、すごいものをつくろう。 — Miraisoftai">
+  <meta property="og:description" content="Web platforms, mobile apps, AI and blockchain products — designed and built in Japan.">
+  <meta property="og:image" content="../assets/img/web.webp">
+  <link rel="alternate" hreflang="en" href="/contact.html">
+  <link rel="alternate" hreflang="ja" href="/ja/contact.html">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="contact-page">
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Miraisoftai ホーム">
+        <span class="brand__mark" lang="ja">未来</span>
+        <span class="brand__name">miraisoftai</span>
+      </a>
+      <nav class="nav" aria-label="メイン">
+        <a href="index.html">ホーム</a>
+        <a href="projects.html">実績</a>
+        <a href="services.html">サービス</a>
+        <a href="contact.html" aria-current="page">お問い合わせ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" aria-label="言語">
+          <a href="../contact.html" lang="en" hreflang="en">EN</a>
+          <span class="is-active" aria-current="true"><span class="lang__ja-full">日本語</span><span class="lang__ja-short">JA</span></span>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="メニューを開く">
+          <svg class="icon-open" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-close" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="モバイル">
+        <a href="index.html">ホーム</a>
+        <a href="projects.html">実績</a>
+        <a href="services.html">サービス</a>
+        <a href="contact.html" aria-current="page">お問い合わせ</a>
+        <a class="btn btn--blue" href="contact.html">相談する</a>
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <section class="contact-hero">
+      <div class="container">
+        <h1 class="display display--page">一緒に、<br><span class="text-blue">すごいもの</span>をつくろう<span class="dot">。</span></h1>
+      </div>
+    </section>
+
+    <section class="contact-main">
+      <div class="container">
+        <div class="contact-grid">
+          <aside class="contact-aside">
+            <span class="shape s-coral" aria-hidden="true"></span>
+            <p class="contact-aside__intro">アイデア段階でも大歓迎です。[1–2] 営業日以内にご返信します。</p>
+            <dl class="contact-info">
+              <div><dt>Email</dt><dd class="strong">[EMAIL]</dd></div>
+              <div><dt>電話</dt><dd class="strong">[PHONE]</dd></div>
+              <div><dt>所在地</dt><dd>[ADDRESS], Japan</dd></div>
+              <div><dt>営業時間</dt><dd>平日 [HOURS]（日本時間）</dd></div>
+            </dl>
+            <div class="next-steps">
+              <h2>ご相談の流れ</h2>
+              <ol>
+                <li><span class="bg-lilac">1</span>担当者からご連絡</li>
+                <li><span class="bg-yellow">2</span>オンラインでヒアリング</li>
+                <li><span class="bg-green">3</span>ご提案・お見積り</li>
+              </ol>
+            </div>
+          </aside>
+
+          <div class="contact-form-card">
+            <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="52b3ec44-f23a-4243-9feb-af86cdb9de19">
+              <input type="hidden" name="subject" value="新規のお問い合わせ（日本語サイト） — miraisoftai">
+              <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-name">お名前<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="f-name" name="name" type="text" placeholder="山田 太郎" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="f-email">メールアドレス<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="f-email" name="email" type="email" placeholder="name@company.com" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="f-company">会社名</label>
+                  <input class="input" id="f-company" name="company" type="text" placeholder="株式会社〇〇" autocomplete="organization">
+                </div>
+                <div class="field">
+                  <label for="f-phone">電話番号</label>
+                  <input class="input" id="f-phone" name="phone" type="tel" autocomplete="tel">
+                </div>
+              </div>
+
+              <fieldset>
+                <legend>ご相談内容（複数選択可）</legend>
+                <div class="chips">
+                  <label class="chip"><input type="checkbox" name="services" value="Web">Web</label>
+                  <label class="chip"><input type="checkbox" name="services" value="Mobile app">モバイルアプリ</label>
+                  <label class="chip"><input type="checkbox" name="services" value="AI / ML">AI / ML</label>
+                  <label class="chip"><input type="checkbox" name="services" value="Blockchain">ブロックチェーン</label>
+                  <label class="chip"><input type="checkbox" name="services" value="DevOps & Cloud">DevOps &amp; Cloud</label>
+                  <label class="chip"><input type="checkbox" name="services" value="UI/UX">UI/UX</label>
+                  <label class="chip"><input type="checkbox" name="services" value="Something else">その他</label>
+                </div>
+              </fieldset>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="f-budget">ご予算</label>
+                  <select class="input" id="f-budget" name="budget">
+                    <option value="">選択してください</option>
+                    <option value="Under ¥1M">100万円未満</option>
+                    <option value="¥1M – ¥5M">100万〜500万円</option>
+                    <option value="¥5M – ¥15M">500万〜1,500万円</option>
+                    <option value="¥15M+">1,500万円以上</option>
+                    <option value="Not sure yet">未定</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-timeline">希望時期</label>
+                  <select class="input" id="f-timeline" name="timeline">
+                    <option value="">選択してください</option>
+                    <option value="As soon as possible">できるだけ早く</option>
+                    <option value="Within 1–3 months">1〜3ヶ月以内</option>
+                    <option value="Within 3–6 months">3〜6ヶ月以内</option>
+                    <option value="Just exploring">情報収集中</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-message">ご相談の詳細<span class="req" aria-hidden="true">*</span></label>
+                <textarea class="input" id="f-message" name="message" placeholder="プロジェクトの概要や課題をご記入ください。" required></textarea>
+              </div>
+
+              <label class="agree"><input type="checkbox" name="privacy" value="agreed" required><span><a href="#">プライバシーポリシー</a>に同意します</span></label>
+
+              <button class="btn btn--blue" type="submit">送信する <span class="arrow" aria-hidden="true">→</span></button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="office">
+          <div class="photo"><img src="../assets/img/office.webp" alt="オフィスの受付とワークスペース" width="1376" height="768" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="Miraisoftai ホーム">
+          <span class="brand__mark" lang="ja">未来</span>
+          <span class="brand__name">miraisoftai</span>
+        </a>
+        <nav class="footer-nav" aria-label="フッター">
+          <a href="index.html">ホーム</a>
+          <a href="services.html">サービス</a>
+          <a href="contact.html">お問い合わせ</a>
+        </nav>
+        <p class="footer-email">[EMAIL]</p>
+      </div>
+      <p class="footer-copy">© 2026 Miraisoftai · [ADDRESS], Japan</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

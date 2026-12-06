@@ -1,13 +1,22 @@
 (function () {
   "use strict";
 
+  var ja = document.documentElement.lang === "ja";
+  var t = {
+    open: ja ? "メニューを開く" : "Open menu",
+    close: ja ? "メニューを閉じる" : "Close menu",
+    sending: ja ? "送信中…" : "Sending…",
+    ok: ja ? "送信しました。担当者よりメールでご連絡いたします。" : "Thank you — we'll reply by email soon.",
+    error: ja ? "送信できませんでした。時間をおいて再度お試しいただくか、メールでご連絡ください。" : "Something went wrong. Please try again or email us directly."
+  };
+
   /* ---------- Mobile menu ---------- */
   var toggle = document.querySelector(".menu-toggle");
   if (toggle) {
     var setMenu = function (open) {
       document.body.classList.toggle("menu-open", open);
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      toggle.setAttribute("aria-label", open ? t.close : t.open);
     };
     toggle.addEventListener("click", function () {
       setMenu(!document.body.classList.contains("menu-open"));
@@ -55,7 +64,7 @@
 
       submit.disabled = true;
       status.className = "form-status";
-      status.textContent = "Sending…";
+      status.textContent = t.sending;
 
       fetch(form.action, {
         method: "POST",
@@ -67,11 +76,11 @@
           if (!json.success) throw new Error(json.message || "Failed");
           form.reset();
           status.className = "form-status is-ok";
-          status.textContent = "Thank you — we'll reply by email soon.";
+          status.textContent = t.ok;
         })
         .catch(function () {
           status.className = "form-status is-error";
-          status.textContent = "Something went wrong. Please try again or email us directly.";
+          status.textContent = t.error;
         })
         .finally(function () { submit.disabled = false; });
     });

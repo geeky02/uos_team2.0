@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>実績 — Miraisoftai</title>
+  <meta name="description" content="国内外のスタートアップから大手企業まで、手がけたプロジェクトの一部です。">
+  <meta name="theme-color" content="#f6f4ff">
+  <meta property="og:title" content="誇れる仕事たち — Miraisoftai">
+  <meta property="og:description" content="Web platforms, mobile apps, AI and blockchain products — designed and built in Japan.">
+  <meta property="og:image" content="../assets/img/web.webp">
+  <link rel="alternate" hreflang="en" href="/projects.html">
+  <link rel="alternate" hreflang="ja" href="/ja/projects.html">
+  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/img/finance.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Miraisoftai ホーム">
+        <span class="brand__mark" lang="ja">未来</span>
+        <span class="brand__name">miraisoftai</span>
+      </a>
+      <nav class="nav" aria-label="メイン">
+        <a href="index.html">ホーム</a>
+        <a href="projects.html" aria-current="page">実績</a>
+        <a href="services.html">サービス</a>
+        <a href="contact.html">お問い合わせ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" aria-label="言語">
+          <a href="../projects.html" lang="en" hreflang="en">EN</a>
+          <span class="is-active" aria-current="true"><span class="lang__ja-full">日本語</span><span class="lang__ja-short">JA</span></span>
+        </div>
+        <a class="btn btn--blue btn--sm" href="contact.html">相談する</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="メニューを開く">
+          <svg class="icon-open" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-close" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="モバイル">
+        <a href="index.html">ホーム</a>
+        <a href="projects.html" aria-current="page">実績</a>
+        <a href="services.html">サービス</a>
+        <a href="contact.html">お問い合わせ</a>
+        <a class="btn btn--blue" href="contact.html">相談する</a>
+      </nav>
+    </div>
+  </header>
+
+    <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">実績</p>
+        <div class="page-hero__row">
+          <h1 class="display display--page">誇れる<br><span class="text-blue">仕事</span>たち<span class="dot">。</span></h1>
+          <p class="lead">国内外のスタートアップから大手企業まで、手がけたプロジェクトの一部です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="container">
+        <article class="featured">
+          <figure class="photo">
+            <img src="../assets/img/finance.webp" alt="Kanso Finance の分析ダッシュボード" width="1400" height="997" fetchpriority="high">
+            <figcaption class="tag">注目の事例</figcaption>
+          </figure>
+          <div class="featured__body">
+            <p class="featured__meta">コンセプト · Fintech · [YEAR]</p>
+            <h2 class="featured__title">Kanso Finance</h2>
+            <div class="featured__copy">
+              <p><strong>課題 —</strong> ［クライアントの課題を1〜2行で］</p>
+              <p><strong>取り組み —</strong> ［デザイン・Web・アプリ開発など］</p>
+            </div>
+            <div class="featured__spacer"></div>
+            <div class="stats">
+              <div class="stat" style="background: var(--tint-lilac)"><b>[X]%</b><span>［成果］</span></div>
+              <div class="stat" style="background: var(--tint-yellow)"><b>[X]x</b><span>［成果］</span></div>
+              <div class="stat" style="background: var(--tint-green)"><b>[X]</b><span>［成果］</span></div>
+            </div>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">Flutter</span><span class="tag">AWS</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <div class="container">
+        <div class="filters" role="group" aria-label="プロジェクトを絞り込む">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">すべて</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">モバイル</button>
+          <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button class="filter" type="button" data-filter="blockchain" aria-pressed="false">ブロックチェーン</button>
+          <button class="filter" type="button" data-filter="cloud" aria-pressed="false">クラウド</button>
+        </div>
+        <div class="work-grid">
+          <article class="work-item" data-category="web">
+            <div class="photo photo--badge-sm"><img src="../assets/img/travel.webp" alt="地図・カメラ・旅のノート" width="1400" height="1106" loading="lazy"><span class="tag">Web</span></div>
+            <h3>Roam Japan</h3>
+            <p>コンセプト · Next.js · Stripe</p>
+          </article>
+          <article class="work-item" data-category="mobile">
+            <div class="photo photo--badge-sm photo--top"><img src="../assets/img/food.webp" alt="Bento Go アプリの画面" width="844" height="1200" loading="lazy"><span class="tag">モバイル</span></div>
+            <h3>Bento Go</h3>
+            <p>コンセプト · React Native</p>
+          </article>
+          <article class="work-item" data-category="ai">
+            <div class="photo photo--badge-sm"><img src="../assets/img/ai.webp" alt="ノートパソコンで作業するエンジニア" width="1400" height="2099" loading="lazy"><span class="tag">AI</span></div>
+            <h3>Tomo AI</h3>
+            <p>コンセプト · Python · LLM</p>
+          </article>
+          <article class="work-item" data-category="blockchain">
+            <div class="photo photo--badge-sm"><img src="../assets/img/nft.webp" alt="Forma Market アプリの画面" width="736" height="552" loading="lazy"><span class="tag">ブロックチェーン</span></div>
+            <h3>Forma Market</h3>
+            <p>コンセプト · Solidity · Web3.js</p>
+          </article>
+          <article class="work-item" data-category="web">
+            <div class="photo photo--badge-sm"><img src="../assets/img/finance.webp" alt="分析ダッシュボードを表示するノートパソコン" width="1400" height="997" loading="lazy"><span class="tag">Web</span></div>
+            <h3>Pulse Workspace</h3>
+            <p>コンセプト · React · Node.js</p>
+          </article>
+          <article class="work-item" data-category="mobile">
+            <div class="photo photo--badge-sm"><img src="../assets/img/fitness.webp" alt="バーベルを持ち上げるアスリート" width="1400" height="933" loading="lazy"><span class="tag">モバイル</span></div>
+            <h3>Move Daily</h3>
+            <p>コンセプト · Flutter · Firebase</p>
+          </article>
+          <article class="work-item" data-category="cloud">
+            <div class="photo photo--badge-sm"><img src="../assets/img/cloud.webp" alt="ネットワークケーブルが並ぶサーバーラック" width="1400" height="786" loading="lazy"><span class="tag">クラウド</span></div>
+            <h3>Nimbus Cloud</h3>
+            <p>コンセプト · AWS · Terraform</p>
+          </article>
+          <article class="work-item" data-category="ai">
+            <div class="photo photo--badge-sm"><img src="../assets/img/docs.webp" alt="ペンで書類に書き込む手元" width="1400" height="934" loading="lazy"><span class="tag">AI</span></div>
+            <h3>Scribe AI</h3>
+            <p>コンセプト · PyTorch · GCP</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta cta--yellow reveal">
+          <span class="cta__shape cta__shape--pink" aria-hidden="true"></span>
+          <h2 class="cta__title">次の実績は、<br>あなたのプロジェクト。</h2>
+          <a class="btn btn--blue btn--lg" href="contact.html">お問い合わせ <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="index.html" aria-label="Miraisoftai ホーム">
+          <span class="brand__mark" lang="ja">未来</span>
+          <span class="brand__name">miraisoftai</span>
+        </a>
+        <nav class="footer-nav" aria-label="フッター">
+          <a href="index.html">ホーム</a>
+          <a href="services.html">サービス</a>
+          <a href="contact.html">お問い合わせ</a>
+        </nav>
+        <p class="footer-email">[EMAIL]</p>
+      </div>
+      <p class="footer-copy">© 2026 Miraisoftai · [ADDRESS], Japan</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
