@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://uos-team2-0.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/services.html"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/ja/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/services.html"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/contact.html"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/ja/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/contact.html"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/book.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/book.html"/>
+  </url>
+  <url>
+    <loc>https://uos-team2-0.vercel.app/ja/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://uos-team2-0.vercel.app/book.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://uos-team2-0.vercel.app/ja/book.html"/>
+  </url>
+</urlset>
