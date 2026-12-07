@@ -743,6 +743,7 @@ a.card-link:hover .photo img { transform: scale(1.04); }
 }
 .form { display: flex; flex-direction: column; gap: 26px; }
 .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.form-grid .field--full { grid-column: 1 / -1; }
 .field label,
 .field .label,
 .form legend {
