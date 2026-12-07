@@ -476,7 +476,7 @@ a.card-link:hover .photo img { transform: scale(1.04); }
 .team__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 40px 20px;
   padding-top: 40px;
 }
 .member .photo {
@@ -491,6 +491,7 @@ a.card-link:hover .photo img { transform: scale(1.04); }
 .border-yellow { border-bottom-color: var(--yellow) !important; }
 .border-green { border-bottom-color: var(--green) !important; }
 .border-pink { border-bottom-color: var(--pink) !important; }
+.border-coral { border-bottom-color: var(--coral) !important; }
 
 /* ==========================================================================
    Work
