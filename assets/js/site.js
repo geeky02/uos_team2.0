@@ -238,7 +238,7 @@
         };
       })(window, "https://app.cal.com/embed/embed.js", "init");
       window.Cal("init", "booking", { origin: CAL_ORIGIN });
-      window.Cal.ns.booking("ui", { theme: "light", hideEventTypeDetails: true, cssVarsPerTheme: { light: { "cal-brand": "#3b3bf5" } } });
+      window.Cal.ns.booking("ui", { theme: "light", hideEventTypeDetails: true, cssVarsPerTheme: { light: { "cal-brand": "#3d3df5" } } });
     };
 
     var embedSeq = 0;

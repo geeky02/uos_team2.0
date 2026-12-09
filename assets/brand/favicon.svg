@@ -1,0 +1,14 @@
+<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Miraisoftai">
+<g clip-path="url(#clip0_0_4)">
+<path d="M66 0H22C9.84974 0 0 9.84974 0 22V66C0 78.1503 9.84974 88 22 88H66C78.1503 88 88 78.1503 88 66V22C88 9.84974 78.1503 0 66 0Z" fill="#3D3DF5"/>
+<g>
+<path d="M19.25 23.375H31.625V64.625H19.25V23.375ZM56.375 23.375H68.75V64.625H56.375V23.375Z" fill="#A9A9FF"/>
+<path d="M19.25 23.375H31.625L44 44L56.375 23.375H68.75L44 64.625L19.25 23.375Z" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath>
+<rect width="88" height="88" fill="white"/>
+</clipPath>
+</defs>
+</svg>
